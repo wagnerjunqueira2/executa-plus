@@ -1,12 +1,1 @@
-{
-  "addons": {
-    "wag@wag.local": {
-      "updates": [
-        {
-          "version": "1.26.200",
-          "update_link": "https://raw.githubusercontent.com/wagnerjunqueira2/executa-plus/main/Executa_plus-1.26.200.xpi"
-        }
-      ]
-    }
-  }
-}
+{"addons": {"wag@wag.local": {"updates": [{"version": "1.26.200", "update_link": "https://github.com/wagnerjunqueira2/executa-plus/releases/download/v1.26.200/Executa_plus-1.26.200.xpi"}]}}}
